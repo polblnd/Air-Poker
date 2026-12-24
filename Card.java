@@ -46,6 +46,10 @@ package air;
 		public int getGameValue() {
 			return this.valor.getValor();
 		}
+
+		public String toString() {
+			return palo + "_" + valor;
+		}
 	}
 
 }
