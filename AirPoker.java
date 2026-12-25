@@ -13,12 +13,10 @@ public class AirPoker {
 
         for (Valor valor : Valor.values()) {
             for (Palo palo : Palo.values()) {
-                if (valor != Valor.Joker && (palo == Palo.Negro || palo == Palo.Rojo)) {
-					continue;
-                }
-				if (valor == Valor.Joker && (palo != Palo.Negro && palo != Palo.Rojo)) {
-					continue;
-				}
+                boolean generateJoker = (palo == Palo.Negro || palo == Palo.Rojo); // Hacer algo así en desk para descartar jokers
+					if (generateJoker != (valor == Valor.Joker)) {
+						continue;
+						}
 
                 Card card = new normalCard(palo, valor);
                 System.out.println(card.getValor() + " " + card.getGameValue() + " " + card.getPalo());
