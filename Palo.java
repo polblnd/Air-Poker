@@ -2,7 +2,7 @@ package air;
 
 enum Palo {
 
-    Picas, Corazones, Diamantes, Treboles, Wild;
+    Picas, Corazones, Diamantes, Treboles, Negro, Rojo;
 
     private static final Palo[] palos = Palo.values();
 
