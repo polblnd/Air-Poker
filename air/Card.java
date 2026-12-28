@@ -25,3 +25,15 @@ public abstract class Card {
 		return palo + "_" + valor;
 	}
 }
+
+class NormalCard extends Card {
+	NormalCard(Palo palo, Valor valor) {
+		super(palo, valor);
+	}
+}
+
+class Comodin extends Card {
+	Comodin(Palo palo, Valor valor) {
+		super(palo, valor);
+	}
+}
