@@ -1,6 +1,4 @@
-
 package air;
-
 
 public class AirPoker {
 	

@@ -1,0 +1,12 @@
+package air;
+
+enum Palo {
+
+    Picas, Corazones, Diamantes, Treboles, Wild;
+
+    private static final Palo[] palos = Palo.valores();
+
+    public static Palo getPalo(int i) {
+			return Palo.palos[i];
+    }
+}
