@@ -7,7 +7,7 @@ import java.util.List;
 public class Baraja {
     private final List<Card> mazo = new ArrayList<>();
 
-    public void crearMazo {
+    public void crearMazo() {
         mazo.clear();
 
         for (Palo palo : palos()) {
