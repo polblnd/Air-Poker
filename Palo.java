@@ -4,9 +4,9 @@ enum Palo {
 
     Picas, Corazones, Diamantes, Treboles, Wild;
 
-    private static final Palo[] palos = Palo.valores();
+    private static final Palo[] palos = Palo.values();
 
     public static Palo getPalo(int i) {
-			return Palo.palos[i];
+        return Palo.palos[i];
     }
 }
