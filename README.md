@@ -11,3 +11,9 @@ Proyecto final de ICC
     Primero creo el ENUM fuera de la clase, ya que game lo va a utilizar para saber cual es la carta de menor valor
     Creo otro ENUM para los valores de las cartas
     1.1 - Creacion de Atributos
+
+2. Diseño clase BARAJA
+    1 - Crear lista
+    2 - Crear cartas
+    3- Añadir Jokers
+    
