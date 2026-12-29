@@ -2,6 +2,7 @@ package air;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.EnumSet;
 
 public class Baraja {
     private final List<Card> mazo = new ArrayList<>();
@@ -11,14 +12,10 @@ public class Baraja {
         Palo[] palos = {Palo.Picas, Palo.Corazones, Palo.Diamantes, Palo.Treboles};
 
         for (Palo palo : palos) {
-            for (Valor valor : Valor.values()) {
-                if (valor != Valor.Joker) {
-                    if (valor == Valor.Dos) {
-                        mazo.add(new Comodin(palo, valor));
-                    } else {
-                        mazo.add(new NormalCard(palo, valor));
-                    }
-                }
+            mazo.add(new Comodin(palo, Valor.Dos));
+
+            for (Valor valor : EnumSet.range(Valor.Tres, Valor.As)) {
+                mazo.add(new NormalCard(palo, valor));
             }
         }
 
