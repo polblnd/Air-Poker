@@ -17,7 +17,13 @@ enum Barajeado {
     }
 
     private static void cortar(List<Card> mazo) {
-        int corte = 3;
-        int cortado = mazo.size() / 2;
+        int corte = 30;
+        int cortado = mazo.size() - corte;
+        List<Card> partearriba new ArrayList<>(mazo.subList(31, mazo.size()));
+        List<Card> parteabajo new ArrayList<>(mazo.subList(0, 30));
+
+        mazo.clear();
+        mazo.addAll(partearriba);
+        mazo.addAll(parteabajo);
     }
 }
