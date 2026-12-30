@@ -1,5 +1,6 @@
 package air;
 
+import java.util.Scanner;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.EnumSet;
@@ -28,15 +29,29 @@ public class Baraja {
     public boolean isEmpty() { // Checar si el mazo esta vacío
         return mazo.size() == 0;
     }
+    public void elegirBarajado(Scanner barajausuario) {
+    	System.out.println("Que barajeado quieres?");
+    	System.out.println("1) Randomizado  2) Corte  3) Riffle");
+    	String opcion = barajausuario.nextLine();
 
-    public void barajar() {
+    	switch (opcion) {
+        	case "1" -> barajar(Barajeado.Randomizado);
+        	case "2" -> barajar(Barajeado.Corte);
+        	case "3" -> barajar(Barajeado.Riffle);
+    	}
 
+    	System.out.println("Nuevo orden:");
+    	prueba();
+    }
+    public void barajar(Barajeado tipo) {
+	tipo.barajeando(mazo);
     }
 
     public void prueba() {
-        for (Card carta : mazo) {
-            System.out.println(carta);
-        }
-        System.out.println("Total: " + mazo.size());
+	for (Card carta : mazo) {
+		System.out.println(carta);
+	}
+	System.out.println("Total de cartas: " + mazo.size());
     }
+
 }
