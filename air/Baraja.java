@@ -18,7 +18,11 @@ public class Baraja {
             mazo.add(new Comodin(palo, Valor.Dos));
 
             for (Valor valor : EnumSet.range(Valor.Tres, Valor.As)) {
-                mazo.add(new NormalCard(palo, valor));
+                mazo.add(switch (valor));	
+		case Siete -> new Siete(palo);
+		case Ocho -> new Ocho(palo);
+		case Diez -> new Diez(palo);
+		default -> new NormalCard(palo);
             }
         }
 
