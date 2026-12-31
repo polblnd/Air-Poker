@@ -18,22 +18,21 @@ public class Baraja {
             mazo.add(new Comodin(palo, Valor.Dos));
 
             for (Valor valor : EnumSet.range(Valor.Tres, Valor.As)) {
-                mazo.add(switch (valor));	
+                mazo.add(switch (valor) {	
 		case Siete -> new Siete(palo);
 		case Ocho -> new Ocho(palo);
 		case Diez -> new Diez(palo);
-		default -> new NormalCard(palo);
-            }
-        }
+		default -> new NormalCard(palo, valor);
+		
+		});
+	    }
+	}
 
         mazo.add(new Comodin(Palo.Negro, Valor.Joker));
         mazo.add(new Comodin(Palo.Rojo, Valor.Joker));
     }
 
-    public boolean isEmpty() { // Checar si el mazo esta vacío
-        return mazo.size() == 0;
-    }
-    public void elegirBarajado(Scanner barajausuario) {
+   public void elegirBarajado(Scanner barajausuario) {
     	System.out.println("Que barajeado quieres?");
     	System.out.println("1) Randomizado  2) Corte  3) Riffle");
     	String opcion = barajausuario.nextLine();

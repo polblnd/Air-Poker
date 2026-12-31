@@ -42,14 +42,11 @@ abstract class PowerCard extends Card {
 	protected PowerCard(Palo palo, Valor valor) {
 		super(palo, valor);
 	}
-	
-	@Override
-	public abstract void power(Game game);
 }
 
 class Siete extends PowerCard {
 	Siete(Palo palo) {
-		super(palo, Valor.Siete)
+		super(palo, Valor.Siete);
 	}
 }
 
